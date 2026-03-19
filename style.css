@@ -182,8 +182,13 @@ main {
   box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
   border: 1px solid rgba(241, 144, 255, 0.1);
   transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+ 
 }
-
+#goal{
+  width: 1000px;
+  margin-left: 200px;
+  margin-top: 40px;
+}
 .mag-tile:hover {
   transform: translateY(-10px) scale(1.01);
   box-shadow: 0 40px 80px rgba(67, 97, 238, 0.12);
@@ -218,7 +223,11 @@ main {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 100%);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.5) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
 }
 
 .tile-badge {
@@ -297,7 +306,11 @@ main {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 100%);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.5) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
 }
 
 .tile-vision .tile-badge {
@@ -555,8 +568,6 @@ main {
   margin-bottom: 8px;
   color: #1a1a1a;
 }
-
-
 
 .skill-icon {
   font-size: 3.5rem;
@@ -850,7 +861,6 @@ main {
 }
 
 @keyframes auto-slide {
-
   0%,
   28% {
     transform: translateX(0);
@@ -872,7 +882,6 @@ main {
 }
 
 @keyframes dot-sync-1 {
-
   0%,
   28% {
     width: 25px;
@@ -895,7 +904,6 @@ main {
 }
 
 @keyframes dot-sync-2 {
-
   0%,
   28% {
     width: 8px;
@@ -919,7 +927,6 @@ main {
 }
 
 @keyframes dot-sync-3 {
-
   0%,
   61% {
     width: 8px;
@@ -963,28 +970,28 @@ main {
   animation: dot-sync-3 15s infinite;
 }
 
-.slide-radio:checked~.skills-viewbox .skills-slides,
-.slide-radio:checked~.skills-viewbox .indicator {
+.slide-radio:checked ~ .skills-viewbox .skills-slides,
+.slide-radio:checked ~ .skills-viewbox .indicator {
   animation: none !important;
 }
 
-#s1:checked~.skills-viewbox .indicator:nth-child(1),
-#s2:checked~.skills-viewbox .indicator:nth-child(2),
-#s3:checked~.skills-viewbox .indicator:nth-child(3) {
+#s1:checked ~ .skills-viewbox .indicator:nth-child(1),
+#s2:checked ~ .skills-viewbox .indicator:nth-child(2),
+#s3:checked ~ .skills-viewbox .indicator:nth-child(3) {
   width: 25px;
   border-radius: 10px;
   background: #4361ee;
 }
 
-#s1:checked~.skills-viewbox .skills-slides {
+#s1:checked ~ .skills-viewbox .skills-slides {
   transform: translateX(0);
 }
 
-#s2:checked~.skills-viewbox .skills-slides {
+#s2:checked ~ .skills-viewbox .skills-slides {
   transform: translateX(-33.333%);
 }
 
-#s3:checked~.skills-viewbox .skills-slides {
+#s3:checked ~ .skills-viewbox .skills-slides {
   transform: translateX(-66.666%);
 }
 
@@ -1189,7 +1196,9 @@ main {
   font-weight: 600;
   cursor: pointer;
   text-align: center;
-  transition: background 0.3s, transform 0.2s;
+  transition:
+    background 0.3s,
+    transform 0.2s;
   font-size: 1rem;
   display: flex;
   align-items: center;
